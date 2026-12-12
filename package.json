@@ -1,0 +1,12 @@
+{
+  "name": "seller-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "test": "node test/app.test.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.45.0"
+  }
+}
